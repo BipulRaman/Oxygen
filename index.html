@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Oxygen | Web apps, mobile apps, custom software and IT consulting</title>
-  <meta name="description" content="Oxygen designs and builds web apps, mobile apps and custom software, and advises businesses on IT decisions.">
+  <title>Oxygen | AI, apps and custom software that sell, save and scale</title>
+  <meta name="description" content="AI agents, web and mobile apps and custom software, built to win customers, cut busywork and grow with your business.">
   <meta name="theme-color" content="#f0f4ef">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Oxygen: software built properly, all the way down">
-  <meta property="og:description" content="Web apps, mobile apps, custom software and IT consulting.">
+  <meta property="og:title" content="Oxygen: software that sells, saves and scales">
+  <meta property="og:description" content="AI agents, web and mobile apps and custom software, built to grow your business.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
@@ -24,115 +24,132 @@
   <a class="brand" href="#top" translate="no"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path class="m3" d="M16 15l12 6-12 6-12-6z"/><path class="m2" d="M16 10l12 6-12 6-12-6z"/><path class="m1" d="M16 5l12 6-12 6-12-6z"/></svg>Oxygen</a>
   <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav id="nav" aria-label="Main">
-    <a href="#interface">Services</a>
+    <a href="#expertise">Expertise</a>
     <a href="#consulting">Consulting</a>
     <a href="#process">Process</a>
     <a href="#questions">Questions</a>
-    <a class="btn" href="#contact">Start a project</a>
+    <a class="btn" href="#contact">Get a quote</a>
   </nav>
 </header>
 
 <main id="main" tabindex="-1">
-  <div class="story" id="story">
-    <div class="stage" id="stage">
-      <img class="poster" src="assets/stack.webp" alt="" width="1200" height="1000" fetchpriority="high">
-      <canvas id="canvas" aria-hidden="true"></canvas>
+  <div class="stage" id="stage">
+    <img class="poster" src="assets/stack.webp" alt="" width="1200" height="1000" fetchpriority="high">
+    <canvas id="canvas" aria-hidden="true"></canvas>
 
-      <div class="deck">
-        <section class="chapter hero on">
-          <h1><span>Built properly,</span> <span>all the way</span> <span>down.</span></h1>
-          <p>Your customers see the screen. Oxygen designs and builds everything beneath it too: web apps, mobile apps and custom software, with clear IT advice before you spend.</p>
-          <div class="actions"><a class="btn btn-lg" href="#contact">Start a project</a><a class="link" href="#demo">See a working demo</a></div>
-        </section>
-        <section class="chapter" id="interface">
-          <h2>Web and mobile apps</h2>
-          <p>The part people touch. Customer portals, dashboards, and iPhone and Android apps that make sense the first time someone opens them.</p>
-        </section>
-        <section class="chapter" id="logic">
-          <h2>Custom software</h2>
-          <p>The rules your business actually runs on, written into software. It handles the routine decisions and asks a person about the rest.</p>
-        </section>
-        <section class="chapter" id="data">
-          <h2>Integrations and reporting</h2>
-          <p>One reliable record in place of five spreadsheets. We connect the systems you already have, so data is entered once and the numbers agree.</p>
-        </section>
-        <section class="chapter" id="infrastructure">
-          <h2>Cloud and hosting</h2>
-          <p>The part nobody notices when it’s done well. Hosting, backups, monitoring and releases, set up so a busy day is just a busy day.</p>
-        </section>
-        <section class="chapter">
-          <h2>Then it works as one.</h2>
-          <p>Every layer is designed to fit the others, so there are no gaps between suppliers for problems to fall into.</p>
-          <div class="actions"><a class="btn btn-lg" href="#demo">Try a working demo</a></div>
-        </section>
-      </div>
-
-      <nav class="keys" id="keys" aria-label="Services by layer">
-        <a href="#interface">Interface<small>Web and mobile apps</small></a>
-        <a href="#logic">Logic<small>Custom software</small></a>
-        <a href="#data">Data<small>Integrations and reporting</small></a>
-        <a href="#infrastructure">Infrastructure<small>Cloud and hosting</small></a>
-      </nav>
+    <div class="deck" aria-live="polite">
+      <section class="chapter hero on">
+        <h1><span>Software that</span> <span>sells, saves</span> <span>and scales.</span></h1>
+          <p>AI agents, web and mobile apps, and custom platforms built to win you customers, cut the busywork and keep up as you grow.</p>
+        <div class="actions"><a class="btn btn-lg" href="#contact">Get a quote</a><a class="link" href="#expertise">See what we do</a></div>
+      </section>
+      <section class="chapter" id="interface">
+          <h2>Apps your customers come back to</h2>
+          <p>Portals, dashboards, and iPhone and Android apps that make it easy to buy from you, book with you and work with you.</p>
+      </section>
+      <section class="chapter" id="logic">
+          <h2>Hand the busywork to&nbsp;AI</h2>
+          <p>Agents and automation take the routine decisions and ask a person about the rest. Your team gets its day back.</p>
+      </section>
+      <section class="chapter" id="data">
+          <h2>Know your numbers, live</h2>
+          <p>One source of truth in place of five spreadsheets. We connect your systems, so every figure agrees and decisions come faster.</p>
+      </section>
+      <section class="chapter" id="infrastructure">
+          <h2>Ready for your busiest day</h2>
+          <p>Cloud hosting that scales when demand does, with backups, monitoring and automatic releases built in.</p>
+      </section>
     </div>
+
+    <nav class="tabs" id="tabs" aria-label="Explore the layers">
+      <a href="#top" aria-current="true">Overview<small>How it fits together</small></a>
+      <a href="#interface">Interface<small>Web and mobile apps</small></a>
+      <a href="#logic">Logic<small>Automation and AI</small></a>
+      <a href="#data">Data<small>Integrations and reporting</small></a>
+      <a href="#infrastructure">Cloud<small>Hosting and backups</small></a>
+    </nav>
   </div>
 
-  <section class="demo" id="demo" aria-labelledby="demo-title">
-    <div class="head">
-      <h2 id="demo-title">Press the button. Watch&nbsp;the&nbsp;office.</h2>
-      <p>A driver confirms a delivery on a phone, and the office screen and map update as it happens. This is a working demo with made-up data.</p>
-    </div>
-    <div class="scene">
-      <div class="office">
-        <div class="office-bar"><strong>Northline Deliveries</strong><span>Van 2, morning round</span></div>
-        <div class="office-body">
-          <div class="office-list">
-            <p class="office-count"><b id="done-count">2</b> of 5 delivered</p>
-            <ol id="stops"></ol>
-          </div>
-          <div class="map">
-            <svg viewBox="0 0 800 440" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Map of the van’s route through five stops">
-              <rect width="800" height="440" class="land"/>
-              <g transform="rotate(-7 320 220) translate(-12 8)">
-                <path d="M-80 330C120 300 150 420 330 390S560 300 700 350 900 330 960 300V620H-80Z" class="water"/>
-                <path d="M222 262H338V358H222Z" class="park"/><path d="M602 152H720V238H602Z" class="park"/>
-                <g stroke="#fff" stroke-width="20" fill="none">
-                  <path d="M70-80V520M210-80V520M350-80V520M480-80V520M590-80V520M732-80V520"/>
-                  <path d="M-80 60H900M-80 140H900M-80 250H900M-80 370H900"/>
-                </g>
-                <g class="blocks">
-                  <path d="M92 82H128V118H92ZM140 82H188V118H140ZM232 82H326V118H232ZM372 82H410V118H372ZM424 82H458V118H424Z"/>
-                  <path d="M92 164H150V226H92ZM164 164H188V226H164ZM232 164H280V190H232ZM232 202H326V228H232ZM372 164H458V196H372ZM372 208H420V228H372Z"/>
-                  <path d="M92 274H188V304H92ZM372 274H416V346H372ZM430 274H458V346H430ZM502 164H568V228H502ZM502 274H568V310H502Z"/>
-                  <path d="M92-10H188V38H92ZM232-10H280V38H232ZM372-10H458V38H372ZM502-10H568V38H502ZM612-10H710V38H612ZM612 82H710V118H612ZM-20 164H48V228H-20ZM-20 82H48V118H-20ZM612 274H710V320H612Z"/>
-                </g>
-                <path id="route" d="M70 370V250H210V140H350V250H480V60H590" fill="none" class="todo" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
-                <path id="route-done" d="M70 370V250H210V140H350V250H480V60H590" fill="none" class="driven" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
-                <g id="map-stops"></g>
-                <g id="van"><circle class="halo" r="19"/><circle class="van" r="11"/></g>
-              </g>
-            </svg>
-          </div>
-        </div>
-      </div>
-
-      <div class="phone driver">
-        <div class="phone-screen">
-          <div class="phone-top"><strong>Driver app</strong><span>Van 2</span></div>
-          <div class="next" id="next" aria-live="polite">
-            <p id="next-label">Next stop</p>
-            <p class="next-name" id="next-name">Mason Print</p>
-            <p id="next-detail">18 Tanner Row, 3 parcels</p>
-          </div>
-          <button class="phone-btn" id="confirm" type="button">Confirm delivery</button>
-        </div>
-      </div>
-    </div>
+  <section class="expertise" id="expertise" aria-labelledby="expertise-title">
+    <h2 id="expertise-title">Everything it takes to get ahead</h2>
+    <ul class="tiles">
+      <li class="tile wide deep">
+        <svg class="sticker" viewBox="0 0 168 168" aria-hidden="true"><g class="cut"><circle cx="84" cy="20" r="9"/><path d="M84 29V44"/><rect x="14" y="72" width="16" height="32" rx="7"/><rect x="138" y="72" width="16" height="32" rx="7"/><rect x="56" y="124" width="56" height="28" rx="10"/><rect x="28" y="44" width="112" height="84" rx="26"/></g><g class="art"><path d="M84 29V44"/><circle class="p" cx="84" cy="20" r="9"/><rect class="p" x="14" y="72" width="16" height="32" rx="7"/><rect class="p" x="138" y="72" width="16" height="32" rx="7"/><rect class="a" x="56" y="124" width="56" height="28" rx="10"/><rect class="s" x="28" y="44" width="112" height="84" rx="26"/><rect class="d" x="44" y="62" width="80" height="46" rx="18"/><path class="eyes" d="M66 85h.1M102 85h.1"/></g></svg>
+        <h3>AI agents and copilots</h3>
+        <p>Put LLM agents to work on support, admin and follow-ups, with your people in control.</p>
+      </li>
+      <li class="tile mid">
+        <svg class="sticker" viewBox="0 0 168 168" aria-hidden="true"><g class="cut"><path d="M70 26C76 66 92 82 132 88C92 94 76 110 70 150C64 110 48 94 8 88C48 82 64 66 70 26Z"/><path d="M130 8C133 27 141 35 160 38C141 41 133 49 130 68C127 49 119 41 100 38C119 35 127 27 130 8Z"/><path d="M136 112C138 125 142 129 155 131C142 133 138 137 136 150C134 137 130 133 117 131C130 129 134 125 136 112Z"/></g><g class="art"><path class="s" d="M70 26C76 66 92 82 132 88C92 94 76 110 70 150C64 110 48 94 8 88C48 82 64 66 70 26Z"/><path class="p" d="M130 8C133 27 141 35 160 38C141 41 133 49 130 68C127 49 119 41 100 38C119 35 127 27 130 8Z"/><path class="a" d="M136 112C138 125 142 129 155 131C142 133 138 137 136 150C134 137 130 133 117 131C130 129 134 125 136 112Z"/></g></svg>
+        <h3>Generative AI</h3>
+        <p>RAG answers drawn from your own data.</p>
+      </li>
+      <li class="tile">
+        <svg class="sticker" viewBox="0 0 168 168" aria-hidden="true"><g class="cut"><path d="M30 48L84 26L138 84L84 142L30 120Z"/><circle class="p" cx="30" cy="48" r="15"/><circle class="p" cx="30" cy="120" r="15"/><circle class="s" cx="84" cy="26" r="15"/><circle class="s" cx="84" cy="84" r="15"/><circle class="s" cx="84" cy="142" r="15"/><circle class="a" cx="138" cy="84" r="15"/></g><g class="art"><path d="M30 48L84 26M30 48L84 84M30 48L84 142M30 120L84 26M30 120L84 84M30 120L84 142M84 26L138 84M84 84L138 84M84 142L138 84"/><circle class="p" cx="30" cy="48" r="15"/><circle class="p" cx="30" cy="120" r="15"/><circle class="s" cx="84" cy="26" r="15"/><circle class="s" cx="84" cy="84" r="15"/><circle class="s" cx="84" cy="142" r="15"/><circle class="a" cx="138" cy="84" r="15"/></g></svg>
+        <h3>Machine learning</h3>
+        <p>See demand coming with predictive models.</p>
+      </li>
+      <li class="tile green">
+        <svg class="sticker" viewBox="0 0 224 168" aria-hidden="true"><g class="cut"><rect x="14" y="16" width="176" height="118" rx="16"/><path d="M142 86l66 25-28 10-11 28z"/></g><g class="art"><rect class="w" x="14" y="16" width="176" height="118" rx="16"/><path class="a" d="M30 16H174Q190 16 190 32V46H14V32Q14 16 30 16Z"/><path class="dots" d="M32 31h.1M46 31h.1M60 31h.1"/><rect class="s" x="32" y="62" width="44" height="54" rx="7"/><path class="ln" d="M92 68H168M92 84H146"/><path class="ln" d="M92 114V104M108 114V98M124 114V106"/><path class="p" d="M142 86l66 25-28 10-11 28z"/></g></svg>
+        <h3>Web apps</h3>
+        <p>Fast portals and PWAs, built to convert.</p>
+      </li>
+      <li class="tile">
+        <svg class="sticker" viewBox="0 0 168 168" aria-hidden="true"><g class="cut"><rect x="36" y="10" width="80" height="148" rx="19"/><path d="M96 40H142Q156 40 156 54V74Q156 88 142 88H122L106 102V88H96Q82 88 82 74V54Q82 40 96 40Z"/></g><g class="art"><rect class="d" x="36" y="10" width="80" height="148" rx="19"/><rect class="w" x="46" y="22" width="60" height="124" rx="10"/><path class="ln" d="M58 114H94M58 128H80"/><rect class="s" x="56" y="40" width="22" height="22" rx="6"/><path class="p" d="M96 40H142Q156 40 156 54V74Q156 88 142 88H122L106 102V88H96Q82 88 82 74V54Q82 40 96 40Z"/><path class="ink" d="M119 77C99 65 107 51 119 59C131 51 139 65 119 77Z"/></g></svg>
+        <h3>Mobile apps</h3>
+        <p>On your customers’ phones, iOS and Android.</p>
+      </li>
+      <li class="tile soft">
+        <svg class="sticker" viewBox="0 0 172 160" aria-hidden="true"><g class="cut"><path d="M26 46H62C54 36 54 14 77 14S100 36 92 46H128V78C138 70 158 72 158 94S138 118 128 110V146H92C100 136 98 118 77 118S54 136 62 146H26V110C36 118 54 116 54 94S36 70 26 78Z"/></g><g class="art"><path class="s" d="M26 46H62C54 36 54 14 77 14S100 36 92 46H128V78C138 70 158 72 158 94S138 118 128 110V146H92C100 136 98 118 77 118S54 136 62 146H26V110C36 118 54 116 54 94S36 70 26 78Z"/><path class="ln" d="M40 60H56M112 60H114"/></g></svg>
+        <h3>Custom software</h3>
+        <p>Event-driven systems built around your edge.</p>
+      </li>
+      <li class="tile green">
+        <svg class="sticker" viewBox="0 0 176 160" aria-hidden="true"><g class="cut"><g transform="rotate(-32 88 80)"><rect x="8" y="52" width="92" height="56" rx="28"/><rect x="76" y="52" width="92" height="56" rx="28"/></g></g><g class="art"><g transform="rotate(-32 88 80)"><path class="s" fill-rule="evenodd" d="M36 52H72A28 28 0 0 1 72 108H36A28 28 0 0 1 36 52ZM36 69A11 11 0 0 0 36 91H72A11 11 0 0 0 72 69Z"/><path class="p" fill-rule="evenodd" d="M104 52H140A28 28 0 0 1 140 108H104A28 28 0 0 1 104 52ZM104 69A11 11 0 0 0 104 91H140A11 11 0 0 0 140 69Z"/><path class="s" d="M66 52H72A28 28 0 0 1 98.500 71L82.500 77A11 11 0 0 0 72 69H66" /></g></g></svg>
+        <h3>APIs and integrations</h3>
+        <p>Your stack, joined by REST and GraphQL.</p>
+      </li>
+      <li class="tile">
+        <svg class="sticker" viewBox="0 0 176 152" aria-hidden="true"><g class="cut"><path d="M50 128C22 128 10 108 14 90C17 74 30 66 44 66C46 38 66 24 88 24C112 24 130 40 132 62C150 62 162 76 162 94C162 114 148 128 128 128Z"/></g><g class="art"><path class="w" d="M50 128C22 128 10 108 14 90C17 74 30 66 44 66C46 38 66 24 88 24C112 24 130 40 132 62C150 62 162 76 162 94C162 114 148 128 128 128Z"/><path class="a" d="M88 48L118 80H101V110H75V80H58Z"/></g></svg>
+        <h3>Cloud-native</h3>
+        <p>Scale on demand with Kubernetes and serverless.</p>
+      </li>
+      <li class="tile mid">
+        <svg class="sticker" viewBox="0 0 168 168" aria-hidden="true"><g class="cut"><path fill="none" stroke-width="45" d="M84 84C70 62 57 54 44 54A30 30 0 0 0 44 114C57 114 70 106 84 84"/><path fill="none" stroke-width="45" d="M84 84C98 62 111 54 124 54A30 30 0 0 1 124 114C111 114 98 106 84 84"/></g><g class="art"><path stroke-width="32" d="M84 84C70 62 57 54 44 54A30 30 0 0 0 44 114C57 114 70 106 84 84"/><path stroke-width="32" d="M84 84C98 62 111 54 124 54A30 30 0 0 1 124 114C111 114 98 106 84 84"/><path class="sp" stroke-width="21" d="M84 84C70 62 57 54 44 54A30 30 0 0 0 44 114C57 114 70 106 84 84"/><path class="po" stroke-width="21" d="M84 84C98 62 111 54 124 54A30 30 0 0 1 124 114C111 114 98 106 84 84"/><path class="sp" stroke-width="21" d="M75 97L84 84 93 71"/></g></svg>
+        <h3>DevOps</h3>
+        <p>Ship new features faster with CI/CD and GitOps.</p>
+      </li>
+      <li class="tile">
+        <svg class="sticker" viewBox="0 0 168 168" aria-hidden="true"><g class="cut"><path d="M24 40C24 14 124 14 124 40V122C124 148 24 148 24 122Z"/><circle cx="126" cy="122" r="27"/></g><g class="art"><path class="a" d="M24 40V122C24 146 124 146 124 122V40Z"/><path class="s" d="M24 40V66C24 90 124 90 124 66V40Z"/><path d="M24 94C24 118 124 118 124 94"/><ellipse class="w" cx="74" cy="40" rx="50" ry="19"/><circle class="p" cx="126" cy="122" r="27"/><path d="M112 130L122 119 130 126 141 112"/></g></svg>
+        <h3>Data platforms</h3>
+        <p>Real-time BI from one lakehouse.</p>
+      </li>
+      <li class="tile deep">
+        <svg class="sticker" viewBox="0 0 168 168" aria-hidden="true"><g class="cut"><path d="M84 14L142 34V80C142 118 116 142 84 156C52 142 26 118 26 80V34Z"/></g><g class="art"><path class="s" d="M84 14L142 34V80C142 118 116 142 84 156C52 142 26 118 26 80V34Z"/><path class="p" d="M84 14L142 34V80C142 118 116 142 84 156Z"/><path d="M84 14L142 34V80C142 118 116 142 84 156C52 142 26 118 26 80V34Z"/><circle class="ink" cx="84" cy="72" r="12"/><path class="ink" d="M79 78H89L94 106H74Z"/></g></svg>
+        <h3>Cybersecurity</h3>
+        <p>The zero trust and SSO big clients ask for.</p>
+      </li>
+      <li class="tile soft">
+        <svg class="sticker" viewBox="0 0 168 168" aria-hidden="true"><g class="cut"><path d="M118 14L154 50 58 146 12 156 22 110Z"/></g><g class="art"><path class="s" d="M22 110L100 32 136 68 58 146Z"/><path class="ln" d="M40 128L118 50"/><path class="w" d="M22 110L58 146 12 156Z"/><path class="ink" d="M17 133L35 151 12 156Z"/><path class="p" d="M118 14Q122 10 126 14L154 42Q158 46 154 50L136 68 100 32Z"/><path class="w" d="M94 38L104 28 140 64 130 74Z"/></g></svg>
+        <h3>Rapid MVPs</h3>
+        <p>Test the market before you spend big.</p>
+      </li>
+      <li class="tile">
+        <svg class="sticker" viewBox="0 0 168 168" aria-hidden="true"><g class="cut"><circle cx="84" cy="84" r="70"/></g><g class="art"><path class="w" fill-rule="evenodd" d="M84 14A70 70 0 1 1 84 154A70 70 0 1 1 84 14ZM84 56A28 28 0 1 0 84 112A28 28 0 1 0 84 56Z"/><g class="p"><path id="band" d="M66 16.400A70 70 0 0 1 102 16.400L91.200 57A28 28 0 0 0 76.800 57Z"/><use href="#band" transform="rotate(90 84 84)"/><use href="#band" transform="rotate(180 84 84)"/><use href="#band" transform="rotate(270 84 84)"/></g></g></svg>
+        <h3>Legacy modernisation</h3>
+        <p>Keep what works. Re-platform the rest.</p>
+      </li>
+      <li class="tile mid">
+        <svg class="sticker" viewBox="0 0 224 172" aria-hidden="true"><g class="cut"><path d="M30 14H122Q140 14 140 32V76Q140 94 122 94H66L40 118V94H30Q12 94 12 76V32Q12 14 30 14Z"/><path d="M112 62H192Q210 62 210 80V120Q210 138 192 138H186V160L162 138H112Q94 138 94 120V80Q94 62 112 62Z"/></g><g class="art"><path class="a" d="M30 14H122Q140 14 140 32V76Q140 94 122 94H66L40 118V94H30Q12 94 12 76V32Q12 14 30 14Z"/><path class="lw" d="M34 40H112M34 58H78"/><path class="s" d="M112 62H192Q210 62 210 80V120Q210 138 192 138H186V160L162 138H112Q94 138 94 120V80Q94 62 112 62Z"/><path class="tick" d="M130 101L146 117 176 85"/></g></svg>
+        <h3>IT consulting</h3>
+        <p>Digital transformation without the guesswork.</p>
+      </li>
+    </ul>
   </section>
 
   <section class="advice" id="consulting" aria-labelledby="advice-title">
     <div>
-      <h2 id="advice-title">IT consulting, before you spend.</h2>
-      <p>Independent advice on tools, vendors, architecture and quotes you’ve been given. Sometimes the right answer is to buy something ready-made, and we’ll say so. Select what applies to see which way we’d lean.</p>
+      <h2 id="advice-title">Don’t overpay for software.</h2>
+      <p>Before you sign anything, get a straight answer on tools, vendors and quotes. If something off the shelf will do the job, we’ll tell you to buy it. Tick what applies and see which way we’d lean.</p>
     </div>
     <div class="advice-panel">
         <fieldset class="weigh" id="weigh">
@@ -151,10 +168,10 @@
   </section>
 
   <section class="process" id="process" aria-labelledby="process-title">
-    <h2 id="process-title">How a project comes together</h2>
+    <h2 id="process-title">From idea to live, without surprises</h2>
     <ol class="steps">
-      <li><h3>Discovery call</h3><p>We talk about the problem first and the technology second. If we’re the wrong fit, we’ll say so then.</p></li>
-      <li><h3>Written proposal</h3><p>What gets built, what doesn’t, and what it costs. Nothing starts until you agree to it.</p></li>
+      <li><h3>Discovery call</h3><p>Tell us the goal. We’ll tell you the quickest sensible way there, or that we’re the wrong fit.</p></li>
+      <li><h3>Written proposal</h3><p>What you get, what you don’t, and what it costs. Nothing starts until you say yes.</p></li>
       <li><h3>Visible progress</h3><p>You get a working link early and use it as we build, while changes are still cheap.</p></li>
       <li><h3>Handover</h3><p>The code, the accounts and the documentation go in your name.</p></li>
       <li><h3>Support</h3><p>We stay available for fixes, updates and whatever the business needs next.</p></li>
@@ -162,7 +179,7 @@
   </section>
 
   <section class="questions" id="questions" aria-labelledby="q-title">
-    <h2 id="q-title">Questions clients ask</h2>
+    <h2 id="q-title">Before you say yes</h2>
     <div class="q-list">
       <details open><summary>Who owns the code?</summary><p>You do. It sits in your own accounts from the start, with notes on how to run it, so any developer can pick it up later.</p></details>
       <details><summary>What does it cost?</summary><p>It depends on the job, so we won’t guess on a web page. You get a written price before any work begins.</p></details>
@@ -174,11 +191,11 @@
 
   <section class="contact" id="contact" aria-labelledby="contact-title">
     <div class="contact-head">
-      <h2 id="contact-title">What should we build?</h2>
-      <p>Tell us what’s broken, slow or missing. A few plain sentences are enough, and we’ll reply with questions, a suggestion, or a time to talk.</p>
+      <h2 id="contact-title">What would you fix first?</h2>
+      <p>Send us two lines about it. You’ll get a straight answer on what it would take, and a written price before any work starts.</p>
     </div>
     <div class="contact-mail">
-      <a id="email" href="mailto:hello@example.com">hello@example.com</a>
+      <a id="email" href="mailto:hello@example.com?subject=Quote%20request">hello@example.com</a>
       <button class="btn btn-lg" id="copy" type="button">Copy email address</button>
       <span class="sr" id="copy-status" role="status"></span>
     </div>
@@ -193,8 +210,7 @@
   <div class="foot-top">
     <a class="brand" href="#top" translate="no"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path class="m3" d="M16 15l12 6-12 6-12-6z"/><path class="m2" d="M16 10l12 6-12 6-12-6z"/><path class="m1" d="M16 5l12 6-12 6-12-6z"/></svg>Oxygen</a>
     <nav aria-label="Footer">
-      <a href="#interface">Services</a>
-      <a href="#demo">Demo</a>
+      <a href="#expertise">Expertise</a>
       <a href="#consulting">Consulting</a>
       <a href="#process">Process</a>
       <a href="#questions">Questions</a>

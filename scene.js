@@ -1,4 +1,4 @@
-/* The 3D stack. createStackScene() returns { layout, render, corners } or throws if WebGL is unavailable. */
+/* The 3D stack. createStackScene() returns { layout, render } or throws if WebGL is unavailable. */
 function createStackScene(canvas) {
   const T = window.THREE;
   const W = 5.4;
@@ -336,7 +336,6 @@ function createStackScene(canvas) {
     { elev: 47, yaw: -19, ys: [11, 0, -0.62, -1.06], fit: [1], ground: 0.5 },
     { elev: 48, yaw: 21, ys: [14, 11, 0, -0.62], fit: [2], ground: 0.6 },
     { elev: 46, yaw: -21, ys: [17, 14, 11, 0], fit: [3], ground: 0.5 },
-    { elev: 29, yaw: 43, ys: [0.42, 0.12, -0.18, -0.48], fit: [0, 1, 2, 3], ground: 0.6 },
   ];
   const mix = (a, b, k) => a + (b - a) * k;
   const rad = Math.PI / 180;
@@ -421,11 +420,5 @@ function createStackScene(canvas) {
     renderer.render(scene, camera);
   }
 
-  // Screen position of each layer's right-hand corner, used to pin the labels.
-  const corners = () => layers.map((l) => project(W / 2, l.position.y + 0.08, D / 2 - 0.2)).map((p, i) => {
-    const q = project(W / 2, layers[i].position.y + 0.08, -D / 2 + 0.2);
-    return q[0] > p[0] ? q : p;
-  });
-
-  return { layout, render, corners };
+  return { layout, render };
 }
